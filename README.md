@@ -10,10 +10,12 @@ There seem to be multiple ways to do this - I was moving to apple music and am l
 
 ## 2 Getting your data
 Navigate to the Spotify account privacy page (https://www.spotify.com/au/account/privacy/) and request your account data (I requested as many options as I could)
+
 As I get my data, I will upload it here as an example.
 
 ## 3 Backup your data!
 You don't wanna accidentally lose it!
+
 I put my data on my google drive
 
 ## 4 Analysing and sorting your data
